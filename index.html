@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisador de Números</title>
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+    <header>
+        <h1>Analisador de Números</h1>
+    </header>
+    <section>
+        <div id="dados">
+            <p>
+                <label for="num">Número: </label>
+                <input type="number" name="fnum" id="fnum">
+            <input type="button" value="Adicionar" class="btn" onclick="adicionar()"><br>
+            </p>
+            <select name="flista" id="flista" size="6" style="margin: 10px 0; width: 200px;">
+            </select> <br>
+            <input type="button" value="Finalizar" class="btn" onclick="finalizar()">
+        </div>
+        <div id="res">            
+        </div>
+    </section>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
